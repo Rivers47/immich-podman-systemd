@@ -4,7 +4,7 @@ ContainerName=immich_machine_learning
 Image=ghcr.io/immich-app/immich-machine-learning:v3.4.1-openvino
 Environment=MACHINE_LEARNING_MODEL_REVISION=v2
 Volume=model-cache:/cache
-AddDevice=/dev/dri/:/dev/dri/
+AddDevice=/dev/dri/pci-0000:14:00.0-render:/dev/dri/renderD128
 Volume=/dev/bus/usb:/dev/bus/usb
 
 HealthCmd=["/bin/bash", "-c", "exec 5<>/dev/tcp/127.0.0.1/3003"]
